@@ -1,0 +1,79 @@
+{
+  "agents": [
+    {
+      "agent_id": "699fe3227860e4fd3db1a8cd",
+      "name": "Copywriter Agent",
+      "role": "sub-agent",
+      "parent_manager_id": "699fe33f6a8736cf5c8827e4",
+      "description": "Drafts engaging social media post copy tailored to the specified platform, tone, and audience from the brief",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "capabilities": ["text"],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/copywriter_agent_response.json"
+    },
+    {
+      "agent_id": "699fe3223b7d3bd4ac508cd3",
+      "name": "SEO Analyst Agent",
+      "role": "sub-agent",
+      "parent_manager_id": "699fe33f6a8736cf5c8827e4",
+      "description": "Researches trending keywords, hashtags, and optimization recommendations for the post topic using web search",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "capabilities": ["text", "web_search"],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/seo_analyst_agent_response.json"
+    },
+    {
+      "agent_id": "699fe33f6a8736cf5c8827e4",
+      "name": "Content Campaign Manager",
+      "role": "manager",
+      "managed_agents": [
+        {
+          "agent_id": "699fe3227860e4fd3db1a8cd",
+          "name": "Copywriter Agent"
+        },
+        {
+          "agent_id": "699fe3223b7d3bd4ac508cd3",
+          "name": "SEO Analyst Agent"
+        }
+      ],
+      "description": "Coordinates the copywriter and SEO analyst, routes the user's brief to both sub-agents, and aggregates their outputs into a single optimized post package",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": ["text", "manager"],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/content_campaign_manager_response.json"
+    },
+    {
+      "agent_id": "699fe33f7860e4fd3db1a8d1",
+      "name": "Graphic Designer Agent",
+      "role": "independent",
+      "description": "Generates branded social media graphics based on the finalized post content, including text overlays and simple visual compositions",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "capabilities": ["text", "image_generation"],
+      "image_output_config": {
+        "model": "dall-e-3",
+        "credential_id": "lyzr_openai"
+      },
+      "voice_config": null,
+      "file_output": false,
+      "response_schema_file": "response_schemas/graphic_designer_agent_response.json"
+    }
+  ]
+}

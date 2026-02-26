@@ -1,0 +1,80 @@
+{
+  "agent_name": "Content Campaign Manager",
+  "agent_id": "699fe33f6a8736cf5c8827e4",
+  "description": "Coordinates the copywriter and SEO analyst, routes the user's brief to both sub-agents, and aggregates their outputs into a single optimized post package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "post_variations": [
+      {
+        "variation_number": "number",
+        "post_text": "string",
+        "character_count": "number",
+        "hook_description": "string"
+      }
+    ],
+    "platform": "string",
+    "tone": "string",
+    "tips": [
+      "string"
+    ],
+    "keywords": [
+      {
+        "keyword": "string",
+        "relevance_score": "number",
+        "search_volume_estimate": "string"
+      }
+    ],
+    "hashtags": [
+      "string"
+    ],
+    "optimization_score": "number",
+    "optimization_tips": [
+      "string"
+    ],
+    "best_posting_times": [
+      "string"
+    ],
+    "trending_related_topics": [
+      "string"
+    ],
+    "competitor_insights": "string"
+  },
+  "example_response": {
+    "post_variations": [
+      {
+        "variation_number": 0,
+        "post_text": "sample string",
+        "character_count": 0,
+        "hook_description": "sample string"
+      }
+    ],
+    "platform": "sample string",
+    "tone": "sample string",
+    "tips": [
+      "sample string"
+    ],
+    "keywords": [
+      {
+        "keyword": "sample string",
+        "relevance_score": 0,
+        "search_volume_estimate": "sample string"
+      }
+    ],
+    "hashtags": [
+      "sample string"
+    ],
+    "optimization_score": 0,
+    "optimization_tips": [
+      "sample string"
+    ],
+    "best_posting_times": [
+      "sample string"
+    ],
+    "trending_related_topics": [
+      "sample string"
+    ],
+    "competitor_insights": "sample string"
+  }
+}

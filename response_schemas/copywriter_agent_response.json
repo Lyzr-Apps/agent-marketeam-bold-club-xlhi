@@ -1,0 +1,38 @@
+{
+  "agent_name": "Copywriter Agent",
+  "agent_id": "699fe3227860e4fd3db1a8cd",
+  "description": "Drafts engaging social media post copy tailored to the specified platform, tone, and audience from the brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "post_variations": [
+      {
+        "variation_number": "number",
+        "post_text": "string",
+        "character_count": "number",
+        "hook_description": "string"
+      }
+    ],
+    "platform": "string",
+    "tone": "string",
+    "tips": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "post_variations": [
+      {
+        "variation_number": 0,
+        "post_text": "sample string",
+        "character_count": 0,
+        "hook_description": "sample string"
+      }
+    ],
+    "platform": "sample string",
+    "tone": "sample string",
+    "tips": [
+      "sample string"
+    ]
+  }
+}

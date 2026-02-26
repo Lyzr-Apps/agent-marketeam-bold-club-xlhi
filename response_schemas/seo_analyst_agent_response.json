@@ -1,0 +1,54 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "699fe3223b7d3bd4ac508cd3",
+  "description": "Researches trending keywords, hashtags, and optimization recommendations for the post topic using web search",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "keywords": [
+      {
+        "keyword": "string",
+        "relevance_score": "number",
+        "search_volume_estimate": "string"
+      }
+    ],
+    "hashtags": [
+      "string"
+    ],
+    "optimization_score": "number",
+    "optimization_tips": [
+      "string"
+    ],
+    "best_posting_times": [
+      "string"
+    ],
+    "trending_related_topics": [
+      "string"
+    ],
+    "competitor_insights": "string"
+  },
+  "example_response": {
+    "keywords": [
+      {
+        "keyword": "sample string",
+        "relevance_score": 0,
+        "search_volume_estimate": "sample string"
+      }
+    ],
+    "hashtags": [
+      "sample string"
+    ],
+    "optimization_score": 0,
+    "optimization_tips": [
+      "sample string"
+    ],
+    "best_posting_times": [
+      "sample string"
+    ],
+    "trending_related_topics": [
+      "sample string"
+    ],
+    "competitor_insights": "sample string"
+  }
+}

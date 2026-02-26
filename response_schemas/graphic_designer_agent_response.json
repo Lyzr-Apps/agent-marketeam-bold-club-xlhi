@@ -1,0 +1,34 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "699fe33f7860e4fd3db1a8d1",
+  "description": "Generates branded social media graphics based on the finalized post content, including text overlays and simple visual compositions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "design_description": "string",
+    "color_palette": [
+      "string"
+    ],
+    "typography_notes": "string",
+    "dimensions": "string",
+    "design_rationale": "string"
+  },
+  "example_response": {
+    "design_description": "sample string",
+    "color_palette": [
+      "sample string"
+    ],
+    "typography_notes": "sample string",
+    "dimensions": "sample string",
+    "design_rationale": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
